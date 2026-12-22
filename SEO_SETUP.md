@@ -63,7 +63,8 @@ Indexing and ranking are not guaranteed.
 - Check mobile widths 320, 375, 768, 1024, and 1440 pixels, navigation and reduced motion.
 - Test schema with https://validator.schema.org/ and https://search.google.com/test/rich-results.
 
-The site self-hosts its fonts, portrait, scripts and styles. Include the entire
-`assets/` directory when publishing. The robot uses WebGL with a static WebP
-fallback. Test with both reduced motion and hardware acceleration disabled, as
-well as with animations enabled. No build step is required.
+The existing portrait is about 30 KB and stays a JPEG to preserve the supplied image.
+It has descriptive alt text and loads eagerly because it is above the fold.
+Scenic CSS images are decorative; their CDN URLs request automatic format selection
+and reduced quality. Actual performance scores and device rendering must be measured
+on the deployed site; this commit does not certify those measurements.
